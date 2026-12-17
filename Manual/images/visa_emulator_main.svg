@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="'Yu Gothic UI', 'Meiryo', sans-serif">
+  <defs>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F294A"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="104%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- 背景ウィンドウ枠 -->
+  <rect x="8" y="8" width="944" height="584" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <!-- タイトルバー -->
+  <rect x="8" y="8" width="944" height="34" rx="8" fill="url(#titleGrad)"/>
+  <rect x="8" y="28" width="944" height="14" fill="url(#titleGrad)"/>
+  <rect x="20" y="15" width="20" height="20" rx="4" fill="#06B6D4" stroke="#E0F2FE" stroke-width="1"/>
+  <text x="30" y="29" text-anchor="middle" font-size="8" font-weight="bold" fill="#FFFFFF">VISA</text>
+  <text x="48" y="30" font-size="13" font-weight="bold" fill="#FFFFFF">Monaca VISA Emulator (GPIB / IVI VISA)</text>
+  <text x="900" y="29" font-size="13" fill="#E2E8F0">—   □   ×</text>
+
+  <!-- メニューバー (5 分類・共通 16px アイコン) -->
+  <rect x="9" y="42" width="942" height="24" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="20" y="58" font-size="11" fill="#1E293B">ファイル(F)      接続(C)      ツール(T)      設定(S)      ヘルプ(H)</text>
+
+  <!-- ツールバー (アイコン専用 DisplayStyle.Image) -->
+  <rect x="9" y="66" width="942" height="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="18" y="70" width="22" height="22" rx="3" fill="#16A34A"/><text x="29" y="85" text-anchor="middle" font-size="10" fill="#FFFFFF">↪</text>
+  <line x1="48" y1="71" x2="48" y2="91" stroke="#CBD5E1"/>
+  <rect x="56" y="70" width="22" height="22" rx="3" fill="#CBD5E1"/><text x="67" y="85" text-anchor="middle" font-size="10" fill="#475569">▶</text>
+  <rect x="84" y="70" width="22" height="22" rx="3" fill="#2563EB"/><text x="95" y="85" text-anchor="middle" font-size="10" fill="#FFFFFF">■</text>
+  <line x1="114" y1="71" x2="114" y2="91" stroke="#CBD5E1"/>
+  <rect x="122" y="70" width="22" height="22" rx="3" fill="#0EA5E9"/><text x="133" y="85" text-anchor="middle" font-size="12" fill="#FFFFFF">+</text>
+  <rect x="150" y="70" width="22" height="22" rx="3" fill="#EF4444"/><text x="161" y="85" text-anchor="middle" font-size="12" fill="#FFFFFF">−</text>
+  <line x1="180" y1="71" x2="180" y2="91" stroke="#CBD5E1"/>
+  <rect x="188" y="70" width="22" height="22" rx="3" fill="#F59E0B"/><text x="199" y="85" text-anchor="middle" font-size="10" fill="#FFFFFF">⚡</text>
+  <rect x="216" y="70" width="22" height="22" rx="3" fill="#64748B"/><text x="227" y="85" text-anchor="middle" font-size="10" fill="#FFFFFF">✕</text>
+  <text x="256" y="85" font-size="10" fill="#64748B">(アイコン専用表示・ツールチップ付き・高 DPI 追従)</text>
+
+  <!-- バス制御状態ランプバー -->
+  <rect x="9" y="96" width="942" height="32" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="18" y="100" width="160" height="24" rx="4" fill="#16A34A"/>
+  <text x="98" y="116" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">PIPE: 稼働中 (待機OK)</text>
+  <rect x="188" y="100" width="84" height="24" rx="4" fill="#06B6D4"/>
+  <text x="230" y="116" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">REN: ON</text>
+  <rect x="280" y="100" width="84" height="24" rx="4" fill="#EA580C"/>
+  <text x="322" y="116" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">LLO: ON</text>
+  <text x="380" y="116" font-size="11" fill="#334155">IFC: 08:52:14   |   DCL: 08:52:16   |   Pipe: \\.\pipe\MonacaVisaEmulator</text>
+
+  <!-- 左ペイン上：仮想 GPIB 計測器一覧 -->
+  <rect x="18" y="122" width="496" height="252" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="26" y="114" width="176" height="16" fill="#F8FAFC"/>
+  <text x="30" y="126" font-size="11" font-weight="bold" fill="#1E293B">仮想 GPIB 計測器一覧 (GPIB0)</text>
+
+  <!-- グリッドヘッダ -->
+  <rect x="26" y="136" width="480" height="24" fill="#E2E8F0" stroke="#CBD5E1"/>
+  <text x="34" y="152" font-size="10.5" font-weight="bold" fill="#1E293B">VISA リソース</text>
+  <text x="150" y="152" font-size="10.5" font-weight="bold" fill="#1E293B">機器名</text>
+  <text x="236" y="152" font-size="10.5" font-weight="bold" fill="#1E293B">制御状態</text>
+  <text x="318" y="152" font-size="10.5" font-weight="bold" fill="#1E293B">STB</text>
+  <text x="364" y="152" font-size="10.5" font-weight="bold" fill="#1E293B">異常注入</text>
+  <text x="424" y="152" font-size="10.5" font-weight="bold" fill="#1E293B">最終コマンド</text>
+
+  <!-- 行1 (選択中) -->
+  <rect x="26" y="160" width="480" height="26" fill="#DBEAFE" stroke="#93C5FD"/>
+  <text x="34" y="177" font-size="10.5" fill="#0F172A">GPIB0::22::INSTR</text>
+  <text x="150" y="177" font-size="10.5" fill="#0F172A">AG_3458A_01</text>
+  <text x="236" y="177" font-size="10.5" font-weight="bold" fill="#0369A1">REMOTE+LLO</text>
+  <text x="318" y="177" font-size="10.5" fill="#0F172A">0x50</text>
+  <text x="364" y="177" font-size="10.5" fill="#15803D">None</text>
+  <text x="424" y="177" font-size="10.5" fill="#0F172A">*IDN?</text>
+
+  <!-- 行2 -->
+  <rect x="26" y="186" width="480" height="26" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="34" y="203" font-size="10.5" fill="#334155">GPIB0::23::INSTR</text>
+  <text x="150" y="203" font-size="10.5" fill="#334155">AG_3458A_02</text>
+  <text x="236" y="203" font-size="10.5" fill="#334155">REMOTE</text>
+  <text x="318" y="203" font-size="10.5" fill="#334155">0x00</text>
+  <text x="364" y="203" font-size="10.5" fill="#15803D">None</text>
+  <text x="424" y="203" font-size="10.5" fill="#334155">MEAS:VOLT:DC?</text>
+
+  <!-- 行3 -->
+  <rect x="26" y="212" width="480" height="26" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="34" y="229" font-size="10.5" fill="#334155">GPIB0::5::INSTR</text>
+  <text x="150" y="229" font-size="10.5" fill="#334155">E3631A_PSU</text>
+  <text x="236" y="229" font-size="10.5" fill="#64748B">LOCAL</text>
+  <text x="318" y="229" font-size="10.5" fill="#334155">0x00</text>
+  <text x="364" y="229" font-size="10.5" fill="#15803D">None</text>
+  <text x="424" y="229" font-size="10.5" fill="#334155">—</text>
+
+  <!-- 左ペイン下：選択計測器設定・異常注入・カスタム SCPI -->
+  <rect x="18" y="384" width="496" height="174" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="26" y="376" width="246" height="16" fill="#F8FAFC"/>
+  <text x="30" y="388" font-size="11" font-weight="bold" fill="#1E293B">選択計測器の設定・異常注入・カスタム SCPI</text>
+
+  <text x="30" y="416" font-size="11" fill="#334155">状態:</text>
+  <rect x="108" y="403" width="14" height="14" rx="2" fill="#2563EB"/>
+  <text x="111" y="414" font-size="10" fill="#FFFFFF">✓</text>
+  <text x="128" y="415" font-size="11" fill="#1E293B">オンライン (応答可)</text>
+  <text x="268" y="416" font-size="11" fill="#334155">異常注入:</text>
+  <rect x="336" y="400" width="166" height="22" rx="3" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="344" y="415" font-size="10.5" fill="#1E293B">なし (正常)              ▼</text>
+
+  <text x="30" y="449" font-size="11" fill="#334155">*IDN? 応答:</text>
+  <rect x="108" y="433" width="394" height="22" rx="3" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="115" y="448" font-size="10.5" fill="#0F172A">KEYSIGHT TECHNOLOGIES,3458A,MY00000001,1.0</text>
+
+  <text x="30" y="482" font-size="11" fill="#334155">基準測定値:</text>
+  <rect x="108" y="466" width="144" height="22" rx="3" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="115" y="481" font-size="10.5" fill="#0F172A">5.00012</text>
+  <rect x="382" y="465" width="120" height="24" rx="3" fill="#2563EB"/>
+  <text x="442" y="481" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">設定を適用</text>
+
+  <text x="30" y="516" font-size="11" fill="#334155">SCPI/応答:</text>
+  <rect x="108" y="500" width="126" height="22" rx="3" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="115" y="515" font-size="10.5" fill="#0F172A">SYST:VER?</text>
+  <rect x="242" y="500" width="132" height="22" rx="3" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="249" y="515" font-size="10.5" fill="#0F172A">1999.0</text>
+  <rect x="382" y="499" width="120" height="24" rx="3" fill="#0F766E"/>
+  <text x="442" y="515" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFFFFF">カスタム応答登録</text>
+
+  <!-- 右ペイン：リアルタイム通信トレース -->
+  <rect x="524" y="122" width="418" height="436" rx="4" fill="#0F172A" stroke="#334155"/>
+  <rect x="532" y="114" width="210" height="16" fill="#F8FAFC"/>
+  <text x="536" y="126" font-size="11" font-weight="bold" fill="#1E293B">リアルタイム VISA / GPIB 通信トレース</text>
+
+  <g font-family="Consolas, monospace" font-size="10.5">
+    <text x="536" y="150" fill="#94A3B8">[08:52:10.102] [VISA] (RM) viOpenDefaultRM -&gt; 0x1000</text>
+    <text x="536" y="170" fill="#94A3B8">[08:52:10.115] [VISA] (GPIB0::INTFC) viOpen(INTFC) -&gt; 0x1001</text>
+    <text x="536" y="190" fill="#38BDF8">[08:52:10.130] [VISA] (GPIB0::22::INSTR) viOpen(AG_3458A_01)</text>
+    <text x="536" y="210" fill="#22D3EE">[08:52:14.011] [BUS]  (GPIB0::INTFC) REN = ON (ASSERT)</text>
+    <text x="536" y="230" fill="#22D3EE">[08:52:14.220] [BUS]  (GPIB0::INTFC) IFC (viGpibSendIFC)</text>
+    <text x="536" y="250" fill="#FB923C">[08:52:16.004] [BUS]  (GPIB0::INTFC) DCL (0x14)</text>
+    <text x="536" y="270" fill="#FB923C">[08:52:16.512] [BUS]  (GPIB0::INTFC) LLO (0x11)</text>
+    <text x="536" y="294" fill="#4ADE80">[08:52:18.100] [TX]   (GPIB0::22::INSTR) *IDN?</text>
+    <text x="536" y="314" fill="#FDE047">[08:52:18.104] [RX]   (GPIB0::22::INSTR) KEYSIGHT,3458A,MY00000001</text>
+    <text x="536" y="338" fill="#22D3EE">[08:52:20.410] [BUS]  (GPIB0::22::INSTR) GET (viAssertTrigger)</text>
+    <text x="536" y="358" fill="#F472B6">[08:52:20.422] [SRQ]  (GPIB0::22::INSTR) SPL -&gt; 0x50 (SRQ=True)</text>
+    <text x="536" y="378" fill="#FDE047">[08:52:20.435] [RX]   (GPIB0::22::INSTR) +5.000511E+00</text>
+  </g>
+
+  <!-- 下部ステータスバー (標準 4 領域) -->
+  <rect x="9" y="566" width="942" height="25" rx="4" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="18" y="582" font-size="10.5" fill="#334155">PIPE: 稼働中 (\\.\pipe\MonacaVisaEmulator)  |  REN: ON | LLO: ON  |  仮想計測器: 3 台 (オンライン 3 台)</text>
+  <text x="940" y="582" text-anchor="end" font-size="10.5" fill="#475569">Monaca VisaEmulator (IVI VISA 16 API 互換)</text>
+</svg>
